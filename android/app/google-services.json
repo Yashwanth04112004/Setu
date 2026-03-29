@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "894936322710",
+    "project_id": "setu-c6f52",
+    "storage_bucket": "setu-c6f52.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:894936322710:android:fcf552ad440e2b86eea8b7",
+        "android_client_info": {
+          "package_name": "com.example.setu"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "894936322710-sh9jsbmhq6sb24bvkk0u833i8pc1j7v8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.setu",
+            "certificate_hash": "e5ed2fa285b66f29a2598dc4c2f8229f91cb6fc4"
+          }
+        },
+        {
+          "client_id": "894936322710-ovg7mkb0silvp81ivbl7febcj3iuuclq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4adNESUgW-3t2repOmeoglQQVjIeQIIQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "894936322710-ovg7mkb0silvp81ivbl7febcj3iuuclq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
